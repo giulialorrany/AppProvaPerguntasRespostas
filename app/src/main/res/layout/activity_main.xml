@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Tela 1 – MainActivity"
+        android:textSize="20sp"
+        android:textStyle="bold"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="O método onCreate é obrigatório em uma Activity."/>
+    <RadioGroup
+        android:id="@+id/radioGroup1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content">
+        <RadioButton
+            android:id="@+id/radioCerto1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Certo"/>
+        <RadioButton
+            android:id="@+id/radioErrado1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Errado"/>
+    </RadioGroup>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Java e Kotlin são as linguagens nativas para o desenvolvimento de aplicativos Android."/>
+    <RadioGroup
+        android:id="@+id/radioGroup2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content">
+        <RadioButton
+            android:id="@+id/radioCerto2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Certo"/>
+        <RadioButton
+            android:id="@+id/radioErrado2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Errado"/>
+    </RadioGroup>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Um aplicativo desenvolvido no Android Studio pode ter apenas uma Activity."/>
+    <RadioGroup
+        android:id="@+id/radioGroup3"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content">
+        <RadioButton
+            android:id="@+id/radioCerto3"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Certo"/>
+        <RadioButton
+            android:id="@+id/radioErrado3"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Errado"/>
+    </RadioGroup>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Buttons, TextViews e EditTexts são exemplos de componentes de tela do Android Studio."/>
+    <RadioGroup
+        android:id="@+id/radioGroup4"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content">
+        <RadioButton
+            android:id="@+id/radioCerto4"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Certo"/>
+        <RadioButton
+            android:id="@+id/radioErrado4"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Errado"/>
+    </RadioGroup>
+
+    <Button
+        android:id="@+id/btnEnviarProva"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Enviar Prova"
+        android:layout_gravity="center"/>
+</LinearLayout>
